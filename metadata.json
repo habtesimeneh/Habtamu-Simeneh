@@ -1,0 +1,6 @@
+{
+  "name": "Tsedy Hotel Web Platform",
+  "description": "An exquisite full-stack web platform for Tsedy Hotel built with Node.js, Express, SQLite, and React, featuring a premium booking system, fine dining, and live concierge dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
